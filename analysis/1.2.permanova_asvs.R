@@ -4,6 +4,7 @@
 # =========== PERCA FLUVIATILIS ============
 #create a physeq_per for only perca fluviatilis
 physeq_per <- subset_samples(physeq_filtered, !(grepl("GAR", sample_names(physeq_filtered))))
+
 # Save my phyloseq object 
 path_to_my_object = here::here("Data","mon_objet_physeq_per.rds")
 saveRDS(physeq_per, file = path_to_my_object)
